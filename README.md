@@ -4,9 +4,10 @@
 
 Live 1-on-1 sessions and productized work that actually ships.
 
-**Website:** [ray.services](https://ray.services)  
 **Rate:** $1 / minute  
-**Payment:** PayPal · Cash App · Stripe · Signal
+**Website:** [ray.services](https://www.ray.services)  
+**Payment:** PayPal · Cash App · Stripe · Signal  
+**Sponsor ongoing work:** [github.com/sponsors/ram133](https://github.com/sponsors/ram133)
 
 These are the exact systems and workflows I use myself and with clients. Everything starts free on GitHub — when you want it built or customized live with you, we jump on a session.
 
@@ -22,15 +23,26 @@ These are the exact systems and workflows I use myself and with clients. Everyth
 | **Digital Product Systems** | Packaging, delivery, and monetization systems for templates, data, and tools |
 | **GitHub + Automation Setup** | Repos, Actions, newsletters, and self-running systems |
 
-No packages. No retainers. No hidden fees. Pay only for the time we spend.
+No packages required. No retainers. No hidden fees. Pay only for the time we spend.
+
+---
+
+## Productized packages also available
+
+See the full list in the Digital Factory:  
+**[SERVICES.md](https://github.com/ram133/digital_factory/blob/main/SERVICES.md)**
+
+Examples: Private knowledge bots, competitor monitors, SEO scorecards, content clip factories, local business automation stacks, digital product sales systems, automated newsletters.
+
+Open a Service Request issue on [digital_factory](https://github.com/ram133/digital_factory) or message me directly.
 
 ---
 
 ## Start Free First
 
 - **[start-here](https://github.com/ram133/start-here)** — Free resources, newsletter, and tools
+- **[Digital Factory](https://github.com/ram133/digital_factory)** — Master hub + full catalog
 - **[NEWS](https://github.com/ram133/NEWS)** — Free daily AI newsletter
-- **[GROK](https://github.com/ram133/GROK)** — Personal AI Agent Toolkit
 - **[automation](https://github.com/ram133/automation)** — Reusable free GitHub Actions
 - **[product-kit](https://github.com/ram133/product-kit)** — Free starter kit for digital products
 
@@ -42,12 +54,12 @@ No packages. No retainers. No hidden fees. Pay only for the time we spend.
 |--------|---------|
 | **Phone / Signal** | +1 (671) 685-9138 · +1 (671) 456-6963 |
 | **Email** | 3659745@gmail.com · crh2123@icloud.com |
-| **Website** | [ray.services](https://ray.services) |
+| **Website** | [ray.services](https://www.ray.services) |
 | **PayPal** | crh2123@icloud.com |
-| **Cash App / Stripe** | Available via [ray.services](https://ray.services) |
+| **GitHub Sponsors** | [sponsors/ram133](https://github.com/sponsors/ram133) |
 
 All payments go directly to Ray.
 
 ---
 
-**Built in public with Grok.**
+**Built in public with Grok. Free resources only.**
