@@ -1,0 +1,37 @@
+name: Live Session Inquiry
+description: Request a $1/min live AI automation / agents / prompt session
+title: "[Session] "
+labels: ["session", "services"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Soft inquiry for a live 1-on-1 session ($1 per minute).
+        Prefer free contact methods listed on the repo.
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Main interest
+      options:
+        - AI Agents
+        - Automation systems
+        - Prompt engineering
+        - Digital product / monetization
+        - GitHub / free infrastructure
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: What do you want to achieve?
+      placeholder: Brief description of your goal
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Preferred contact (Signal / email / other)
+      placeholder: Keep it free-friendly
+    validations:
+      required: true
