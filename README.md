@@ -6,7 +6,7 @@ Live 1-on-1 sessions and productized work that actually ships.
 
 **Rate:** $1 / minute  
 **Website:** [ray.services](https://www.ray.services)  
-**Payment:** PayPal · Cash App · Stripe · Signal  
+**Payment:** PayPal · Signal  
 **Sponsor ongoing work:** [github.com/sponsors/ram133](https://github.com/sponsors/ram133)
 
 These are the exact systems and workflows I use myself and with clients. Everything starts free on GitHub — when you want it built or customized live with you, we jump on a session.
@@ -42,9 +42,10 @@ Open a Service Request issue on [digital_factory](https://github.com/ram133/digi
 
 - **[start-here](https://github.com/ram133/start-here)** — Free resources, newsletter, and tools
 - **[Digital Factory](https://github.com/ram133/digital_factory)** — Master hub + full catalog
-- **[NEWS](https://github.com/ram133/NEWS)** — Free daily AI newsletter
+- **[NEWS](https://github.com/ram133/NEWS)** — Free daily AI newsletter (Watch for free delivery)
+- **[Affiliates27bot](https://t.me/Affiliates27bot)** — Free referral / affiliate engine (primary free cash path)
+- **[GROK](https://github.com/ram133/GROK)** · **[flex-ai](https://github.com/ram133/flex-ai)** — Personal AI agent systems
 - **[automation](https://github.com/ram133/automation)** — Reusable free GitHub Actions
-- **[product-kit](https://github.com/ram133/product-kit)** — Free starter kit for digital products
 
 ---
 
@@ -53,7 +54,7 @@ Open a Service Request issue on [digital_factory](https://github.com/ram133/digi
 | Method | Details |
 |--------|---------|
 | **Phone / Signal** | +1 (671) 685-9138 · +1 (671) 456-6963 |
-| **Email** | 3659745@gmail.com · crh2123@icloud.com |
+| **Email** | crh2509@icloud.com · crh2123@icloud.com |
 | **Website** | [ray.services](https://www.ray.services) |
 | **PayPal** | crh2123@icloud.com |
 | **GitHub Sponsors** | [sponsors/ram133](https://github.com/sponsors/ram133) |
