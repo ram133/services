@@ -54,9 +54,9 @@ Open a Service Request issue on [digital_factory](https://github.com/ram133/digi
 | Method | Details |
 |--------|---------|
 | **Phone / Signal** | +1 (671) 685-9138 · +1 (671) 456-6963 |
-| **Email** | crh2509@icloud.com · crh2123@icloud.com |
+| **Email** | crh2509@icloud.com · crh2509@icloud.com |
 | **Website** | [ray.services](https://www.ray.services) |
-| **PayPal** | crh2123@icloud.com |
+| **PayPal** | crh2509@icloud.com |
 | **GitHub Sponsors** | [sponsors/ram133](https://github.com/sponsors/ram133) |
 
 All payments go directly to Ray.
